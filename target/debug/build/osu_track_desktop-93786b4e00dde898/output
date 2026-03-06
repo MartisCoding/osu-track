@@ -1,0 +1,3 @@
+cargo:rustc-env=GIT_HASH=
+cargo:rustc-env=GIT_HASH_LONG=HEAD
+cargo:rustc-env=GIT_DIRTY=clean

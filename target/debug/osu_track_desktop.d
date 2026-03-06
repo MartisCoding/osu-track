@@ -1,0 +1,1 @@
+/Users/gavriilnatesov/osu-track/osu_track_desktop/target/debug/osu_track_desktop: /Users/gavriilnatesov/osu-track/osu_track_desktop/src/main.rs /Users/gavriilnatesov/osu-track/osu_track_desktop/src/util/mod.rs
