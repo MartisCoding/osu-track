@@ -1,4 +1,5 @@
-use std::{fs::File, io::BufReader};
+use std::{fs::File, io::BufReader, path::{Path, PathBuf, absolute}};
+use dioxus::html::{link::r#as, mo};
 use serde::{Deserialize, Serialize};
 
 
@@ -13,6 +14,7 @@ pub struct BootstrapConfig {
     // Just logger configuration for now
     pub log_level: String,
     pub targets: Vec<String>,
+    pub settings_path: String,
 }
 
 pub fn from_file(path: &str) -> GlobalConfig {
@@ -51,7 +53,18 @@ pub fn setup_logger(config: &BootstrapConfig) {
         if target == "stdout" {
             dispatch = dispatch.chain(std::io::stdout());
         } else if let Some(path) = target.strip_prefix("file:") {
-            let file_appender = fern::log_file(path).expect("Failed to open log file");
+            let mut modified_path = path.to_owned();
+
+            if path.contains("{timestamp}") {
+                modified_path = modified_path.replace("{timestamp}", &chrono::Local::now().format("%Y-%m-%d %H-%M-%S").to_string());
+            }
+
+            let as_path = PathBuf::from(&modified_path);
+            if !as_path.exists() {
+                File::create(as_path).expect("Failed to create log file");
+            }
+
+            let file_appender = fern::log_file(modified_path).expect("Failed to open log file");
             dispatch = dispatch.chain(file_appender);
         }
     }

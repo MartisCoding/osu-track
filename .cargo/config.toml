@@ -1,3 +1,3 @@
 
 [env]
-CONFIG_PATH = "./settings/config.json"
+CONFIG_PATH = "./config/bootstrap.json"

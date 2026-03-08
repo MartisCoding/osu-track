@@ -1,0 +1,25 @@
+[2026-03-09 00:53:07 INFO osu_track_desktop] Starting osu!Track 0.0.1-alpha
+[2026-03-09 00:53:07 DEBUG osu_track_desktop] Git hash: 106a135, dirty: yes
+[2026-03-09 00:53:07 DEBUG osu_track_desktop::settings] Initalizing Settings at directory: .\settings\
+[2026-03-09 00:53:07 DEBUG osu_track_desktop::settings] File settings.json doesn't exist in the target directory. Creating new...
+[2026-03-09 00:53:07 ERROR osu_track_desktop] Failed to initalize settings... using default settings
+[2026-03-09 00:53:07 INFO osu_track_desktop] Initializing application...
+[2026-03-09 00:53:08 DEBUG tungstenite::handshake::server] Server handshake done.
+[2026-03-09 00:53:10 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:11 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:11 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:11 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:12 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:12 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:12 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:12 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:12 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:12 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!
+[2026-03-09 00:53:13 INFO osu_track_desktop] clicked!

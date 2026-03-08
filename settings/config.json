@@ -1,9 +1,0 @@
-{
-  "bootstrap": {
-    "log_level": "Debug",
-    "targets": [
-      "stdout",
-      "file:logs/osu_track.log"
-    ]
-  }
-}

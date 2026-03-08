@@ -1,0 +1,4 @@
+[2026-03-09 00:10:35 INFO osu_track_desktop] Starting osu!Track 0.0.1-alpha
+[2026-03-09 00:10:35 DEBUG osu_track_desktop] Git hash: 106a135, dirty: yes
+[2026-03-09 00:10:35 INFO osu_track_desktop] Initializing application...
+[2026-03-09 00:10:35 DEBUG tungstenite::handshake::server] Server handshake done.
