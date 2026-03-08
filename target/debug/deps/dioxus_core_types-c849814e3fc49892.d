@@ -1,9 +1,0 @@
-/Users/gavriilnatesov/osu-track/osu_track_desktop/target/debug/deps/dioxus_core_types-c849814e3fc49892.d: /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/lib.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/bubbles.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/bundled.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/formatter.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/hr_context.rs
-
-/Users/gavriilnatesov/osu-track/osu_track_desktop/target/debug/deps/libdioxus_core_types-c849814e3fc49892.rmeta: /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/lib.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/bubbles.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/bundled.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/formatter.rs /Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/hr_context.rs
-
-/Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/lib.rs:
-/Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/bubbles.rs:
-/Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/bundled.rs:
-/Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/formatter.rs:
-/Users/gavriilnatesov/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-core-types-0.7.3/src/hr_context.rs:
