@@ -1,1 +1,8 @@
 [2026-03-06 22:31:20 INFO osu_track_desktop] Starting osu!Track 0.1.0
+[2026-03-06 22:36:59 INFO osu_track_desktop] Starting osu!Track 0.0.1-alpha
+[2026-03-06 22:37:16 INFO osu_track_desktop] Starting osu!Track 0.0.1-alpha
+[2026-03-06 22:37:16 DEBUG osu_track_desktop] Git hash: f02f964, dirty: dirty
+[2026-03-06 22:45:54 INFO osu_track_desktop] Starting osu!Track 0.0.1-alpha
+[2026-03-06 22:45:54 DEBUG osu_track_desktop] Git hash: f02f964, dirty: yes
+[2026-03-06 22:45:54 INFO osu_track_desktop] Initializing application...
+[2026-03-06 22:45:57 DEBUG tungstenite::handshake::server] Server handshake done.

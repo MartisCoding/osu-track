@@ -6,3 +6,6 @@ src/main.rs:
 src/util/mod.rs:
 
 # env-dep:CARGO_PKG_VERSION=0.0.1-alpha
+# env-dep:GIT_DIRTY=yes
+# env-dep:GIT_HASH=f02f964
+# env-dep:GIT_HASH_LONG=f02f9647ce43c4ae56e51a9091462cedd9f94318

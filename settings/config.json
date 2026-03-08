@@ -1,6 +1,6 @@
 {
   "bootstrap": {
-    "log_level": "Info",
+    "log_level": "Debug",
     "targets": [
       "stdout",
       "file:logs/osu_track.log"

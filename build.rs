@@ -36,5 +36,5 @@ fn main() {
         false
     };
 
-    println!("cargo:rustc-env=GIT_DIRTY={}", if dirty { "dirty" } else { "clean" });
+    println!("cargo:rustc-env=GIT_DIRTY={}", if dirty { "yes" } else { "no" });
 }
